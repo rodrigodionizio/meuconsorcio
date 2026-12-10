@@ -1,12 +1,12 @@
 {
-  "concurso": 6122,
-  "data_sorteio": "02/12/2026",
-  "federal_original": "059034",
+  "concurso": 6123,
+  "data_sorteio": "06/12/2026",
+  "federal_original": "042046",
   "cota": 3177,
-  "alvo": 4034,
-  "alvo_bruto": 9034,
+  "alvo": 2046,
+  "alvo_bruto": 2046,
   "sorteada": false,
-  "distancia": 857,
+  "distancia": 1131,
   "prob_exata_por_sorteio_pct": 0.02,
   "assembleias_esperadas_restantes": 177,
   "premissas": {
@@ -19,8 +19,16 @@
       5
     ]
   },
-  "atualizado_em": "06/12/2026 03:47",
+  "atualizado_em": "10/12/2026 10:54",
   "historico": [
+    {
+      "concurso": 6123,
+      "data_sorteio": "06/12/2026",
+      "federal_original": "042046",
+      "alvo": 2046,
+      "distancia": 1131,
+      "sorteada": false
+    },
     {
       "concurso": 6122,
       "data_sorteio": "02/12/2026",
